@@ -339,7 +339,7 @@ if ((angry == 1) && ((!instance_exists(angryeffectid)) && (state == 0)))
     }
 }
 if (global.combotime > 0)
-    global.combotime -= 0.5
+    global.combotime -= 0.1
 if ((global.combotime == 0) && (global.combo != 0))
     global.combo = 0
 if (input_buffer_jump < 8)

@@ -18,5 +18,6 @@ global.srank = 0
 global.arank = 0
 global.brank = 0
 global.crank = 0
+global.combometer = true
 character = "PEPPINO"
 display_set_gui_size(960, 540)
